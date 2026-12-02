@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { mountForecast } from "./scene";
 import { LINKEDIN_URL, LinkedInIcon } from "../LinkedInIcon";
@@ -341,9 +340,6 @@ export default function ForecastSite() {
           <div>
             <h4>Company</h4>
             <ul>
-              <li>
-                <Link href="/advisors">GaltonKS for advisors</Link>
-              </li>
               <li>
                 <a href="#trust">Security</a>
               </li>
