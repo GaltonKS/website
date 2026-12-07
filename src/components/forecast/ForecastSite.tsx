@@ -304,7 +304,8 @@ export default function ForecastSite() {
                   <a href={ACUITY_URL} target="_blank" rel="noopener noreferrer">
                     Open the booking page
                   </a>
-                  . See our <a href="/GaltonKS-Privacy-Policy.pdf">privacy policy</a>.
+                  . Prefer email? Write to <a href="mailto:hello@galtonks.com">hello@galtonks.com</a>. See our{" "}
+                  <a href="/GaltonKS-Privacy-Policy.pdf">privacy policy</a>.
                 </p>
               </div>
             </div>
@@ -346,6 +347,12 @@ export default function ForecastSite() {
               </li>
               <li>
                 <a href="#book">Book a walkthrough</a>
+              </li>
+              <li>
+                <a href="mailto:hello@galtonks.com">hello@galtonks.com</a>
+              </li>
+              <li>
+                <a href="/GaltonKS-Privacy-Policy.pdf">Privacy policy</a>
               </li>
             </ul>
           </div>
