@@ -56,8 +56,8 @@ export default function ForecastSite() {
           <div className="hero">
             <h1>Forecasts you can check line by line.</h1>
             <p className="lede">
-              Upload a business&apos;s monthly financials and get a twelve-month projection, with every assumption and
-              formula behind it shown.
+              Upload your business&apos;s monthly financials and get a twelve-month projection, with every assumption
+              and formula behind it shown.
             </p>
             <div className="ctas">
               <a className="btn" href="#book">
@@ -134,7 +134,7 @@ export default function ForecastSite() {
                 <p className="kicker">Upload</p>
                 <h2>Start from the numbers you already have.</h2>
                 <p>
-                  Export a profit and loss by month from any accounting system and upload it as a CSV. The engine checks
+                  Export a monthly profit and loss from your accounting system and upload it as a CSV. The engine checks
                   every row, totals each month, and flags gaps so a missing month never skews the trend.
                 </p>
                 <div className="links">
@@ -215,10 +215,11 @@ export default function ForecastSite() {
 
           <section id="stack">
             <div className="stack-head">
-              <h2 className="sec-title">One engine behind your dashboards, portals and reports.</h2>
+              <h2 className="sec-title">Works alongside the tools you already use.</h2>
               <p>
-                The engine runs as an API. Send it actuals, ask for a forecast, and get back numbers plus the reasoning,
-                ready to show in whatever your team or your clients already use.
+                Start from an export of your books. The engine sends back the forecast and the reasoning behind every
+                number, ready for your own dashboard, your monthly report or a conversation with your accountant or
+                lender.
               </p>
             </div>
             <div className="flow">
@@ -226,7 +227,7 @@ export default function ForecastSite() {
                 id="flow"
                 viewBox="0 0 1100 300"
                 role="img"
-                aria-label="Diagram: accounting exports flow into the Forecast Engine API, which feeds dashboards, client portals and reports."
+                aria-label="Diagram: accounting exports and spreadsheets flow into the Forecast Engine, which feeds your dashboard, your accountant or lender, and monthly reports."
               ></svg>
               <div className="code">
                 <div>
@@ -250,16 +251,16 @@ export default function ForecastSite() {
 
           <section id="trust">
             <h2 className="sec-title" style={{ maxWidth: "16ch" }}>
-              Built to be trusted with client data.
+              Built to be trusted with your numbers.
             </h2>
             <div className="trust" style={{ marginTop: 40 }}>
               <div>
-                <h3>Each client kept separate</h3>
-                <p>Every query is scoped to one client. A forecast from one never appears under another.</p>
+                <h3>Each business kept separate</h3>
+                <p>Every request is scoped to one business. Your forecast never appears under anyone else&apos;s.</p>
               </div>
               <div>
                 <h3>Same inputs, same answer</h3>
-                <p>The math is deterministic, so a forecast can be rerun and audited months later.</p>
+                <p>The math is deterministic, so a forecast can be rerun and checked months later.</p>
               </div>
               <div>
                 <h3>Honest about weak data</h3>
@@ -286,11 +287,11 @@ export default function ForecastSite() {
                 <h2>See it run on your numbers.</h2>
                 <p>
                   Pick a time. In 30 minutes we&apos;ll load a sample of your financials, walk through each driver, and show how
-                  scenarios would work for you or your clients.
+                  scenarios would work for your business.
                 </p>
                 <ul>
                   <li>Bring a recent profit and loss export if you have one</li>
-                  <li>We&apos;ll talk about how it fits your stack</li>
+                  <li>We&apos;ll talk about how it fits the tools you already use</li>
                   <li>No commitment, no slides</li>
                 </ul>
               </div>
