@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { mountForecast } from "./scene";
 import { LINKEDIN_URL, LinkedInIcon } from "../LinkedInIcon";
@@ -268,11 +267,11 @@ export default function ForecastSite() {
               </div>
               <div>
                 <h3>Key-based access</h3>
-                <p>Every call except a health check needs an API key.</p>
+                <p>Every request for forecast data needs an API key.</p>
               </div>
               <div>
                 <h3>Corrections are safe</h3>
-                <p>Re-uploading a month replaces that account&apos;s amount, with no double counting.</p>
+                <p>Upload a month again and its amounts are replaced, never counted twice.</p>
               </div>
               <div className="next">
                 <h3>Plain-language scenarios</h3>
@@ -317,7 +316,7 @@ export default function ForecastSite() {
           <div>
             <h4>GaltonKS Forecast Engine</h4>
             <p style={{ margin: 0, maxWidth: "34ch" }}>
-              Driver-based forecasts with the math shown. Sample data on this page is synthetic.
+              Driver-based forecasts with the math shown. Sample data on this page is synthetic. GaltonKS is a planning tool, not financial, tax or investment advice.
             </p>
             <a className="social" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer"
                aria-label="GaltonKS on LinkedIn" title="GaltonKS on LinkedIn">
@@ -341,9 +340,6 @@ export default function ForecastSite() {
           <div>
             <h4>Company</h4>
             <ul>
-              <li>
-                <Link href="/advisors">GaltonKS for advisors</Link>
-              </li>
               <li>
                 <a href="#trust">Security</a>
               </li>

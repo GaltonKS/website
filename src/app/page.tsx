@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     "Upload a business's monthly financials and get a twelve-month projection, with every assumption and formula behind it shown.",
 };
 
-/** The home page is the Forecast Engine. The advisor product's page is at /advisors. */
+/** The home page is the Forecast Engine. /advisors (the retired advisor product) redirects here. */
 export default function Home() {
   return <ForecastSite />;
 }
