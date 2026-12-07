@@ -534,8 +534,8 @@ export function mountForecast(root: HTMLElement): () => void {
       ["Spreadsheets", "One row per account per month"],
     ];
     const right = [
-      ["Dashboards", "Your team's view"],
-      ["Client portals", "What your clients see"],
+      ["Your dashboard", "Where you check the numbers"],
+      ["Accountant or lender", "Shared when they ask"],
       ["Reports", "Monthly packs and reviews"],
     ];
     const cx = 550,

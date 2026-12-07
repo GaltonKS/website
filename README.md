@@ -4,9 +4,9 @@ Marketing site for GaltonKS. Two pages:
 
 - `/` (home): the **Forecast Engine** (the `forecast-engine` product). `/forecast`, its
   old address, redirects here.
-- `/advisors`: Galton AI (the `advisor-engine` product): a live Galton board hero, the
-  number-check replay, the household risk profile, security, and a contact form for
-  booking meetings.
+- `/advisors`: redirects to the home page. It held Galton AI (the retired `advisor-engine`
+  product); the page's code is kept in `src/app/advisors/` in case an advisory version
+  comes back.
 
 Next.js 16 (App Router) · Tailwind CSS 4 · Framer Motion · TypeScript
 
