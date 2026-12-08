@@ -45,7 +45,7 @@ export default function ForecastSite() {
             <a href="#stack">How it connects</a>
             <a href="#trust">Security</a>
             <a className="btn" href="#book">
-              Book a walkthrough
+              Book a discovery call
             </a>
           </nav>
         </div>
@@ -61,7 +61,7 @@ export default function ForecastSite() {
             </p>
             <div className="ctas">
               <a className="btn" href="#book">
-                Book a walkthrough
+                Book a discovery call
               </a>
               <a className="tlink" href="#forecast-board">
                 Try the live forecast
@@ -196,7 +196,7 @@ export default function ForecastSite() {
                 </p>
                 <div className="links">
                   <a className="tlink" href="#book">
-                    Book a walkthrough
+                    Book a discovery call
                   </a>
                 </div>
               </div>
@@ -286,12 +286,12 @@ export default function ForecastSite() {
               <div>
                 <h2>See it run on your numbers.</h2>
                 <p>
-                  Pick a time. In 30 minutes we&apos;ll load a sample of your financials, walk through each driver, and show how
-                  scenarios would work for your business.
+                  Pick a time. In about 30 minutes we&apos;ll learn how your business runs today, show you a sample on example
+                  data, and talk through how it would fit the tools you already use.
                 </p>
                 <ul>
                   <li>Bring a recent profit and loss export if you have one</li>
-                  <li>We&apos;ll talk about how it fits the tools you already use</li>
+                  <li>The first step is a free 14-day pilot, built from your own exports</li>
                   <li>No commitment, no slides</li>
                 </ul>
               </div>
@@ -346,7 +346,7 @@ export default function ForecastSite() {
                 <a href="#trust">Security</a>
               </li>
               <li>
-                <a href="#book">Book a walkthrough</a>
+                <a href="#book">Book a discovery call</a>
               </li>
               <li>
                 <a href="mailto:hello@galtonks.com">hello@galtonks.com</a>
